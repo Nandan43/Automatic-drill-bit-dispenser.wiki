@@ -10,3 +10,4 @@ Names of the students
 |Vishesh|robotics|1832|dharwad|
 |Hareesh|badminton|1801|hubli|
 |Nandan|coding|1844|hubli|
+![Ai bot](https://images.app.goo.gl/yBMMmTctPNGWm583A)
