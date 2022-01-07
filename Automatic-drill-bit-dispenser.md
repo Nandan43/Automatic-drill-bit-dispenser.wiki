@@ -6,7 +6,7 @@ Names of the students
 4.Vishesh
 |student name|hobbies|roll no|place|
 |------------|-------|-------|-----|
-|hareesh|playing|1801|bailhongal|
-|Nandan|robotics|1830|dharwad|
-|Nandan|badminton|1844|hubli|
-|vishesh|coding|1832|jamshedpur|
+|Nandan|playing|1830|dharwad|
+|Vishesh|robotics|1832|dharwad|
+|Hareesh|badminton|1801|hubli|
+|Nandan|coding|1844|hubli|
