@@ -10,4 +10,5 @@ Names of the students
 |Vishesh|robotics|1832|dharwad|
 |Hareesh|badminton|1801|hubli|
 |Nandan|coding|1844|hubli|
-https://www.istockphoto.com/photo/little-robot-waving-hand-cute-robot-isolated-on-white-background-3d-rendering-gm1250677553-364848199
+
+![Ai bot](https://www.istockphoto.com/photo/little-robot-waving-hand-cute-robot-isolated-on-white-background-3d-rendering-gm1250677553-364848199)
